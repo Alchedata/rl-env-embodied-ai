@@ -1,6 +1,6 @@
-# NVEX
-### Neural Versatile Embodied eXperience
+# NVEX: Neural Versatile Embodied eXperience
 
+### Introduction
 A reinforcement learning simulation environment for training the **Unitree G1 humanoid robot** on household tasks — from robust locomotion to LLM-guided long-horizon manipulation. Built on **NVIDIA Isaac Lab** with a 4-level task hierarchy designed for sim-to-real transfer.
 
 ---
