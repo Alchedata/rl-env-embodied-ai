@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-homesim"
+version = "0.1.0"
+description = "OpenSpec scaffold for a Unitree G1 Isaac Lab home simulation environment"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "exts/isaaclab_g1"}
+
+[tool.setuptools.packages.find]
+where = ["exts/isaaclab_g1"]

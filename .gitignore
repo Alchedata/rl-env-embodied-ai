@@ -1,0 +1,8 @@
+.playwright-mcp/
+.venv/
+.claude/
+.vscode/
+FILE_LIST.md
+
+full_tree.txt
+.DS_STORE/

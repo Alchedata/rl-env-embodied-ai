@@ -1,0 +1,46 @@
+[
+  {
+    "asset_id": "living_sofa_a",
+    "type": "sofa",
+    "room_types": ["living_room"],
+    "size": [2.2, 0.9],
+    "usd_path": "assets/partnet/sofa_a.usd"
+  },
+  {
+    "asset_id": "coffee_table_a",
+    "type": "table",
+    "room_types": ["living_room"],
+    "size": [1.0, 0.6],
+    "usd_path": "assets/partnet/coffee_table_a.usd"
+  },
+  {
+    "asset_id": "bed_a",
+    "type": "bed",
+    "room_types": ["bedroom"],
+    "size": [2.1, 1.8],
+    "usd_path": "assets/partnet/bed_a.usd"
+  },
+  {
+    "asset_id": "dresser_drawer_a",
+    "type": "drawer",
+    "room_types": ["bedroom"],
+    "size": [1.2, 0.5],
+    "usd_path": "assets/partnet/dresser_drawer_a.usd",
+    "joint_limits": {"translation_m": [0.0, 0.3]}
+  },
+  {
+    "asset_id": "kitchen_cabinet_a",
+    "type": "cabinet",
+    "room_types": ["kitchen"],
+    "size": [1.6, 0.7],
+    "usd_path": "assets/partnet/kitchen_cabinet_a.usd",
+    "joint_limits": {"door_deg": [0.0, 120.0]}
+  },
+  {
+    "asset_id": "kitchen_table_a",
+    "type": "table",
+    "room_types": ["kitchen"],
+    "size": [1.4, 0.8],
+    "usd_path": "assets/partnet/kitchen_table_a.usd"
+  }
+]
