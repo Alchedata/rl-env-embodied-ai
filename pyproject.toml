@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "g1-homesim"
+name = "nvex"
 version = "0.1.0"
-description = "OpenSpec scaffold for a Unitree G1 Isaac Lab home simulation environment"
+description = "NVEX — Neural Versatile Embodied eXperience: Isaac Lab RL environment for Unitree G1 humanoid home tasks"
 requires-python = ">=3.9"
 dependencies = []
 

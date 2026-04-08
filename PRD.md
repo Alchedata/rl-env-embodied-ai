@@ -1,9 +1,9 @@
-# Product Requirements Document: G1-HomeSim
-## General Embodied AI Household Simulation Environment for Unitree G1
+# Product Requirements Document: NVEX
+## Neural Versatile Embodied eXperience — Household Simulation Environment for Unitree G1
 
 | Field | Details |
 |---|---|
-| **Project** | G1-HomeSim — General Embodied AI Household Simulation |
+| **Project** | NVEX — Neural Versatile Embodied eXperience |
 | **Version** | v1.2 |
 | **Owner** | Fei Wang |
 | **Platform** | NVIDIA Isaac Lab / Isaac Sim 4.0+ |
